@@ -441,7 +441,7 @@ components.html(html_code, height=480)
 # -------------------------------------------------------------
 st.markdown("""
 <div class="note-box">
-    <div class="note-quote">"A soul that carries beauty, and a beauty that carries a soul"</div> <!-- EDIT QUOTE HERE -->
+    <div class="note-quote">"A soul that carries beauty, and a beauty that carries a soul."</div> <!-- EDIT QUOTE HERE -->
     <div class="note-sub"></div> <!-- EDIT SUBTITLE HERE -->
 </div>
 """, unsafe_allow_html=True)
